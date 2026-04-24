@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的周邊清單</title>
+    <style>
+        body { font-family: "Microsoft JhengHei", sans-serif; background-color: #f9f9f9; padding: 10px; }
+        .container { max-width: 500px; margin: auto; background: white; border-radius: 10px; padding: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #444; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        td { padding: 10px 5px; border-bottom: 1px solid #eee; vertical-align: middle; }
+        .item-info { display: flex; align-items: center; }
+        .item-img { width: 50px; height: 50px; object-fit: cover; border-radius: 5px; margin-right: 10px; }
+        select, input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>周邊確認清單</h2>
+    <table>
+        <tr>
+            <td>
+                <div class="item-info">
+                    <img src="圖片網址" class="item-img" alt="周邊圖">
+                    <span>角色壓克力</span>
+                </div>
+            </td>
+            <td width="30%">
+                <select>
+                    <option>未購買</option>
+                    <option>已購買</option>
+                    <option>預購中</option>
+                </select>
+            </td>
+            <td width="30%">
+                <input type="text" placeholder="備註...">
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
